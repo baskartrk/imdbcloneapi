@@ -1,0 +1,38 @@
+{
+  "name": "imdbcloneapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "node test-api.js",
+    "test:api": "node test-api.js",
+    "test:auth": "node test-auth.js",
+    "test:entities": "node test-entities.js",
+    "test:relationships": "node test-relationships.js",
+    "test:public": "node test-public.js",
+    "test:sequelize": "node test-sequelize.js",
+    "demo:sequelize": "node examples/sequelize-benefits.js",
+    "setup-db": "node setup-database.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.14.5",
+    "sequelize": "^6.37.7",
+    "sequelize-cli": "^6.6.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
